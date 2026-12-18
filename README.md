@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Dynatrace Service Flow Analysis](https://dynatrace.com)**  
-
-  AI-powered end-to-end transaction flow visualizer automatically mapping every service, queue, and database call in real time with response-time breakdown, failure rates, and Davis AI root-cause detection.
-
-
-
-- **[Datadog Service Map & APM](https://datadoghq.com)**  
-
-  Interactive, real-time microservice dependency graph generated from distributed APM traces, displaying request throughput, p99 latency, error rates, and upstream/downstream blast radius.
-
-
-
-- **[Honeycomb](https://honeycomb.io)**  
-
-  High-cardinality observability and distributed tracing platform built on OpenTelemetry enabling engineers to slice complex service flows, query wide events, and isolate tail-latency anomalies.
-
-
-
-- **[ServiceNow Cloud Observability (formerly Lightstep)](https://servicenow.com)**  
-
-  Distributed tracing and service health platform engineered for high-scale microservice architectures to analyze critical paths, deployment regressions, and cross-service latency dependencies.
-
-
-
-- **[New Relic Service Maps & Distributed Tracing](https://newrelic.com)**  
-
-  Full-stack observability suite providing dynamic topology maps, cross-application trace waterfalls, database call breakdowns, and anomalous span detection.
-
-
-
-- **[Cisco AppDynamics (Flow Maps)](https://appdynamics.com)**  
-
-  Enterprise Application Performance Monitoring (APM) platform automatically discovering business transaction flow maps, node health, and baseline latency deviations across hybrid environments.
-
-
-
-- **[IBM Instana](https://instana.com)**  
-
-  Automated real-time observability platform offering 1-second granularity metrics, automatic distributed tracing without code changes, and dynamic dependency graph mapping.
-
-
-
-- **[Groundcover](https://groundcover.com)**  
-
-  eBPF-powered cloud-native observability platform delivering zero-instrumentation distributed tracing, live service flow maps, and Kubernetes pod-to-pod latency analysis.
-
-
-
-- **[Grafana Cloud (Traces & Service Graph)](https://grafana.com)**  
-
-  Managed observability platform uniting Grafana Tempo distributed tracing, Prometheus service-graph metrics, and interactive node-graph visualizations.
-
-
-
-- **[Chronosphere](https://chronosphere.io)**  
-
-  Cloud-native observability platform built on M3 and OpenTelemetry helping high-scale engineering teams analyze microservice dependencies, trace critical paths, and control telemetry cardinality.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Cisco AppDynamics (Flow Maps)](https://appdynamics.com)** | Enterprise APM platform automatically discovering business transaction flow maps, node health, and baseline latency deviations across hybrid environments. | **$6/mo per CPU core** (Infrastructure, billed annually); $33/mo per core (Premium); $50/mo per core (Enterprise) | **30-day free trial** (AppDynamics Pro); no permanent free tier | **Cisco:** ~$480B–$513B market cap (~$63B–$67B annual revenue) |
+| **[IBM Instana](https://instana.com)** | Automated real-time observability platform offering 1-second granularity metrics, automatic distributed tracing without code changes, and dynamic dependency graph mapping. | **$23.10/MVS/mo** (SaaS) or ~$0.04/MVS-hr (pay-per-use); $385.20/MVS/yr (Self-Hosted) | **14-day full-featured free trial** + instant sandbox demo; no permanent free tier | **IBM:** ~$240B–$255B market cap (~$67.5B–$69.8B annual revenue) |
+| **[ServiceNow Cloud Observability (formerly Lightstep)](https://servicenow.com)** | Distributed tracing and service health platform engineered for high-scale microservice architectures to analyze critical paths, deployment regressions, and cross-service latency dependencies. | **Custom enterprise quotes** (usage-based on Active Time Series, Span GB, Logs GB); *Note: reached EOL March 1, 2026* | **30-day free trial** (historically for Incident Response) or shared trial pool (1 GB logs/day, 3-day retention); no permanent free tier | **ServiceNow (parent):** ~$200B+ market cap |
+| **[Datadog Service Map & APM](https://datadoghq.com)** | Interactive, real-time microservice dependency graph generated from distributed APM traces, displaying request throughput, p99 latency, error rates, and upstream/downstream blast radius. | **$31–$36/host/mo** (APM Pro; includes 150 GB ingested spans & 1M indexed spans/host/mo) | **14-day free trial** (full APM); permanent free tier is Infrastructure Monitoring only (up to 5 hosts, 1-day retention; excludes APM) | **Datadog:** ~$59B–$65B market cap (~$1.2B+ quarterly revenue) |
+| **[Dynatrace Service Flow Analysis](https://dynatrace.com)** | AI-powered end-to-end transaction flow visualizer automatically mapping every service, queue, and database call in real time with response-time breakdown, failure rates, and Davis AI root-cause detection. | **~$7/mo** (~$0.01/hr per host Foundation); ~$29/mo (~$0.04/hr Infrastructure); ~$58/mo (~$0.01/memory-GiB-hr for 8 GiB Full-Stack) | **15-day free trial** + public sandbox; no permanent free tier | **Dynatrace:** ~$13B–$14.2B market cap (~$2.02B ARR) |
+| **[Grafana Cloud (Traces & Service Graph)](https://grafana.com)** | Managed observability platform uniting Grafana Tempo distributed tracing, Prometheus service-graph metrics, and interactive node-graph visualizations. | **$19/mo** platform fee + usage (Pro; $8/mo per extra user); $25,000/yr commit (Enterprise) | **Permanent free tier:** 10,000 active metric series, 50 GB each logs/traces/profiles per month, 3 active users, 14-day retention | **Grafana Labs:** ~$9B valuation ($600M+ ARR) |
+| **[New Relic Service Maps & Distributed Tracing](https://newrelic.com)** | Full-stack observability suite providing dynamic topology maps, cross-application trace waterfalls, database call breakdowns, and anomalous span detection. | **$0.40/GB** data ingest ($0.60/GB Data Plus) beyond free 100 GB; Core users $49/mo; Full Platform users $10–$349+/mo | **Permanent free tier:** 100 GB/mo data ingest, 1 Full Platform user, unlimited Basic users, 8-day retention, 500 synthetic checks/mo | **New Relic:** $6.5B acquisition valuation (~$925M–$967M annual revenue) |
+| **[Chronosphere](https://chronosphere.io)** | Cloud-native observability platform built on M3 and OpenTelemetry helping high-scale engineering teams analyze microservice dependencies, trace critical paths, and control telemetry cardinality. | **Custom enterprise pricing** based on persisted writes (data points per second - DPPS); no public self-serve tiers | **Guided enterprise POC/pilot** (time-limited, scoped); no public self-serve free tier or trial | **Chronosphere:** ~$3.35B–$3.4B acquisition by Palo Alto Networks (~$160M prior ARR) |
+| **[Groundcover](https://groundcover.com)** | eBPF-powered cloud-native observability platform delivering zero-instrumentation distributed tracing, live service flow maps, and Kubernetes pod-to-pod latency analysis. | **~$30/mo** starting tier (billed per host/node rather than GB ingested) | **Free tier / trial** (no credit card required), limited to small-scale testing / single-cluster visibility | **Groundcover:** $500M valuation (~$160M total funding) |
+| **[Honeycomb](https://honeycomb.io)** | High-cardinality observability and distributed tracing platform built on OpenTelemetry enabling engineers to slice complex service flows, query wide events, and isolate tail-latency anomalies. | **$150/mo** (Pro: 50M events/mo, 250M time-series data points/mo, 100 triggers, 2 SLOs, SSO) | **Permanent free tier:** 20M events/mo, 100M time-series data points/mo, unlimited seats & queries, 2,000 EPS cap | **Honeycomb:** ~$480M last private valuation (~$147M total funding, ~$27M–$43M+ est. ARR) |
 
 
 
