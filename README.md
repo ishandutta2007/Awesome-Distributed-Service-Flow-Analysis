@@ -66,7 +66,7 @@ Structurally, the sector exhibits a **hybrid dynamic**: it is **concentrated at 
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub Stars_Count (descending):*
+*Sorted by GitHub_Stars_Count (descending):*
 
 - **[Netdata](https://github.com/netdata/netdata)** [![GitHub Repo stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers)  
   Real-time, zero-configuration open-source monitoring agent featuring eBPF network connection tracking and interactive per-second service communication diagnostics.
